@@ -1,0 +1,203 @@
+﻿═══════════════════════════════════════════════════════════════
+                    NET KAZEM DOWNLOADER
+                   Universal Video Downloader
+                      Version 2.0
+═══════════════════════════════════════════════════════════════
+
+【 Overview 】
+
+Net Kazem Downloader is a professional and multi-purpose video 
+and audio downloader supporting over 16 platforms. With a 
+beautiful and simple user interface, it offers features like 
+downloading in various qualities, subtitle extraction, and 
+converting subtitle text to speech (Text-to-Speech).
+
+───────────────────────────────────────────────────────────────
+
+【 Features 】
+
+• Download video from 16+ platforms
+• Audio only download (convert to MP3)
+• Quality selection (144p to 4K and Best)
+• Auto platform detection
+• Video thumbnail preview
+• Subtitle download (with video or separately)
+• Keyword search for subtitles
+• Text-to-Speech conversion from subtitles
+• Supports Persian, English, Arabic and more languages
+• Pause/Resume download feature
+• Right-click menu for copy/paste URL
+• Draggable window (for mobile/touch)
+• Download speed and size display
+• Complete download log
+
+───────────────────────────────────────────────────────────────
+
+【 Supported Platforms 】
+
+✓ YouTube       ✓ Instagram     ✓ Aparat 
+✓ TikTok        ✓ Pinterest     ✓ LinkedIn
+✓ Facebook      ✓ Twitter/X     ✓ Twitch
+✓ Vimeo         ✓ Reddit        ✓ SoundCloud
+✓ Dailymotion   ✓ Bilibili      ✓ And more...
+
+───────────────────────────────────────────────────────────────
+
+【 Available Qualities 】
+
+• Audio Only    (MP3 only)
+• 144p          (Very low quality)
+• 240p          (Low quality)
+• 360p          (Medium quality)
+• 480p          (Good quality)
+• 720p          (HD quality)
+• 1080p         (Full HD quality)
+• Best          (Best available quality)
+
+───────────────────────────────────────────────────────────────
+
+【 Subtitle Features 】
+
+• Extract subtitles from video
+• Display list of available subtitles
+• Search subtitles by keyword (e.g., English, Persian)
+• Download subtitles separately
+• Display subtitle text in log
+
+───────────────────────────────────────────────────────────────
+
+【 Text-to-Speech Features (TTS) 】
+
+• Extract text from subtitle file
+• Auto convert text to MP3 audio file
+• Supports multiple languages:
+  - Persian (Male & Female)
+  - US & UK English (Male & Female)
+  - Arabic (Male & Female)
+  - Turkish, French, German, Spanish
+• Save audio file to download folder
+
+───────────────────────────────────────────────────────────────
+
+【 Buttons and Functions 】
+
+START DOWNLOAD : Start video or audio download
+PAUSE          : Pause download (can resume)
+RESUME         : Resume download from same point
+STOP           : Stop download completely
+CLEAR LOG      : Clear the log window
+SEARCH         : Search subtitles by keyword
+SHOW ALL       : Show all available subtitles
+EXTRACT TEXT   : Extract subtitle text
+GENERATE AUDIO : Convert text to speech
+PLAY AUDIO     : Play generated audio file
+
+───────────────────────────────────────────────────────────────
+
+【 How to Use 】
+
+1. Paste video URL in the URL field
+   (Right-click and select Paste)
+
+2. Select quality and download type (Video or MP3)
+
+3. If needed, search and select subtitle
+
+4. Click EXTRACT TEXT to extract subtitle text
+
+5. Select voice and click GENERATE AUDIO to convert to speech
+
+6. Click START DOWNLOAD
+
+7. Use PAUSE and RESUME while downloading
+
+───────────────────────────────────────────────────────────────
+
+【 Required Files for Execution 】
+
+To run the program, the following files are required:
+
+• yt-dlp.exe     - Video download engine
+• ffmpeg.exe     - Video/audio processing
+• ffprobe.exe    - Video info extraction
+• icon.ico       - Program icon (optional)
+• icon/          - Folder for platform icons (optional)
+
+───────────────────────────────────────────────────────────────
+
+【 Supported Operating Systems 】
+
+✓ Windows 10 (64-bit)
+✓ Windows 11 (64-bit)
+✓ Windows 7/8 (with prerequisites)
+
+───────────────────────────────────────────────────────────────
+
+【 System Requirements 】
+
+• CPU: 1 GHz or higher
+• RAM: 2 GB (4 GB recommended)
+• Storage: 200 MB for installation + download space
+• Internet connection
+
+───────────────────────────────────────────────────────────────
+
+【 Tips & Tricks 】
+
+• Right-click on URL field to copy/paste links
+• Drag the blue title bar to move the window
+• Scroll to see all options
+• Log window shows all download details
+• Generated audio files are saved in Downloads folder
+
+───────────────────────────────────────────────────────────────
+
+【 Troubleshooting 】
+
+Issue: yt-dlp not found
+Solution: Place yt-dlp.exe next to the program
+
+Issue: FFmpeg error
+Solution: Place ffmpeg.exe and ffprobe.exe next to the program
+
+Issue: No subtitles found
+Solution: Use SHOW ALL button or search by keyword
+
+Issue: Thumbnail not showing
+Solution: Restart the program or check internet connection
+
+───────────────────────────────────────────────────────────────
+
+【 Contact & Support 】
+
+Developer: Mehdi Al Saadi (MehdiAlSaadi)
+Version: 2.0
+Release Date: 2020-2026
+
+Contact via:
+• Personal Aparat Channel: Mehdi Al Saadi (MehdiAlSaadi)
+• Telegram: @MehdiAlSaadi
+• Email: dbdallkazym@gmail.com
+
+For issues and ───────────────────────────────────────────────────────────────
+
+【 Developer Info 】
+
+Name: Mehdi Al Saadi (mehdialsaaedi)
+Role: Founder & Developer of Net Kazem Downloader
+Contact: Available on my personal Aparat channel
+
+For support, bug reports, or feature requests:
+Please visit my Aparat page and contact me directly.
+
+───────────────────────────────────────────────────────────────
+
+【 License 】
+
+This software is Open Source and released under the MIT License.
+Personal and commercial use is permitted.
+
+═══════════════════════════════════════════════════════════════
+         Net Kazem Downloader - Power of Download
+           Created by Mehdi Al Saadi (mehdialsaaedi)
+═══════════════════════════════════════════════════════════════
