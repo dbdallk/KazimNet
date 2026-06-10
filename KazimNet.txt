@@ -30,7 +30,7 @@ converting subtitle text to speech (Text-to-Speech).
 • Draggable window (for mobile/touch)
 • Download speed and size display
 • Complete download log
-
+https://drive.google.com/drive/folders/1tsKOJn8izWUn9tZeD0ECAue2YmQsGj5S
 ───────────────────────────────────────────────────────────────
 
 【 Supported Platforms 】
